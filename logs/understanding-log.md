@@ -14,7 +14,7 @@
 | H6.2 | Linearity | 4X₁−X₂ | 4X₁(ω)−X₂(ω) | OK | |
 | H6.3 | Delay | x(t−3) | e^{-iω·3} X(ω) | OK | Phase per ω, not X(ω−3) |
 | H6.4 | Modulation | x(t)e^{i5t} | X(ω−5) | OK | Multiply time → arg shift in X |
-| H6.5 | Scale | x(3t) | | | |
+| H6.5 | Scale | x(3t) | (1/3) X(ω/3) | OK | 1/\|a\| and ω/a from u-sub |
 | H6.6 | Real even | class of X | | | |
 | H6.7 | t·x(t) | i dX/dω | | | |
 | H6.8 | Conv vs multiply | y=x∗h | | | |

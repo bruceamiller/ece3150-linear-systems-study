@@ -53,6 +53,17 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 | x′(t) | iω X(ω) |
 | x″(t) | −ω² X(ω) |
 
+**u-sub on the integral (derive any row above):**
+
+Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrightarrow X\).
+
+1. **Delay** \(y(t)=x(t-t_0)\): let \(u=t-t_0\) → \(Y(\omega)=e^{-i\omega t_0}X(\omega)\).
+2. **Modulation** \(y(t)=x(t)e^{i\omega_c t}\): combine exponents → \(Y(\omega)=X(\omega-\omega_c)\).
+3. **Scale** \(y(t)=x(at)\), \(a\neq 0\): let \(u=at\), \(t=u/a\), \(dt=du/a\) → \(Y(\omega)=\dfrac{1}{|a|}\,X\!\left(\dfrac{\omega}{a}\right)\).
+4. **Scale + shift** \(y(t)=x(at+b)\): let \(u=at+b\) → \(Y(\omega)=\dfrac{1}{|a|}\,e^{i\omega b/a}\,X\!\left(\dfrac{\omega}{a}\right)\).
+
+**Checks:** \(x(t/2)\) ⇒ \(a=1/2\) ⇒ \(2X(2\omega)\). \(x(3t)\) ⇒ \(\tfrac{1}{3}X(\omega/3)\).
+
 **Conv vs multiply:** y=x∗h → **Y=HX** (no 2π). y=x·h → **Y=(1/2π)(X∗H)**.
 
 **DC / energy:** X(0)=∫x dt (not x(0)). ∫|x|² dt = (1/2π)∫|X|² dω.
