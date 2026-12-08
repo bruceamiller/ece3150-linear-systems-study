@@ -1,0 +1,49 @@
+# Understanding log — pauses, checks, exams
+
+**Coach:** log every pause answer and timed score here. See `AGENTS.md`.
+
+**Legend:** OK · Refine · Review
+
+---
+
+## Current focus: HW6 study pauses
+
+| # | Topic | Prompt (summary) | Your answer | Status | Notes |
+|---|--------|------------------|-------------|--------|--------|
+| H6.1 | Meaning of X(ω) | Frequency content? | | | |
+| H6.2 | Linearity | 4X₁−X₂ | | | |
+| H6.3 | Delay | x(t−3) | | | |
+| H6.4 | Modulation | x(t)e^{i5t} | | | |
+| H6.5 | Scale | x(3t) | | | |
+| H6.6 | Real even | class of X | | | |
+| H6.7 | t·x(t) | i dX/dω | | | |
+| H6.8 | Conv vs multiply | y=x∗h | | | |
+| H6.9 | X(0) | ∫x vs x(0) | | | |
+| H6.10 | Gaussian width | narrow t vs wide ω | | | |
+| H6.11 | Rect sinc | [−3,3] pulse | | | |
+| H6.12 | Inverse pair | 6/(9+ω²) | | | |
+
+### HW6 timed (after pauses)
+
+| Part | Score | Weak Q |
+|------|-------|--------|
+| Part I (1–15) | | |
+| Part II (16–20) | | |
+
+---
+
+## Section 1 — completed (desktop)
+
+MT1 A **10/10**, B **8/10**. Full pause table on desktop `ECE3150_Understanding_Log.md` if you need history.
+
+---
+
+## Section 2 — completed study + MT2
+
+MT2 A **7/10**, B **8/10**. Review: symmetry letters, X(0), x(at+b), partial fractions.
+
+---
+
+## Section 3 — not started
+
+*(Add rows when you open `study/04-section-3-fs-laplace.md`.)*
