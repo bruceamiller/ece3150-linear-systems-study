@@ -15,7 +15,7 @@
 | H6.3 | Delay | x(t−3) | e^{-iω·3} X(ω) | OK | Phase per ω, not X(ω−3) |
 | H6.4 | Modulation | x(t)e^{i5t} | X(ω−5) | OK | Multiply time → arg shift in X |
 | H6.5 | Scale | x(3t) | (1/3) X(ω/3) | OK | 1/\|a\| and ω/a from u-sub |
-| H6.6 | Real even | class of X | | | |
+| H6.6 | Real even | class of X | Real and even in ω | OK | Special case of X(−ω)=X*(ω) |
 | H6.7 | t·x(t) | i dX/dω | | | |
 | H6.8 | Conv vs multiply | y=x∗h | | | |
 | H6.9 | X(0) | ∫x vs x(0) | | | |
