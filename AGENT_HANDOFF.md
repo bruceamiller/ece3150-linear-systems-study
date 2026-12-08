@@ -2,7 +2,7 @@
 
 **Student:** Bruce  
 **Final:** Wed **Dec 10, 2026**, 8:00–9:50 AM  
-**Last updated:** Dec 8, 2026
+**Last updated:** Dec 8, 2026 (evening)
 
 ---
 
@@ -31,7 +31,7 @@ After H6 pauses (and quick HW6 Check): timed **HW6** on paper/PDF (laptop); scor
 
 - **Section 1:** complete  
 - **Section 2 study + MT2:** complete; weak spots: symmetry **letter** (real even = B not A), **X(0)** area not x(0), **x(at+b)** delay vs exponent, **partial fractions** B−A on top  
-- **HW6 study pauses:** **not started** in log  
+- **HW6 study pauses:** **H6.1–H6.4** OK; next **H6.5** scale  
 - **Section 3:** not started  
 
 Known MT2 fixes: δ scaling (Sec 1); **t·x** TI vs linear; circuit **output node**.
@@ -49,6 +49,11 @@ Known MT2 fixes: δ scaling (Sec 1); **t·x** TI vs linear; circuit **output nod
 ## Workflow (see AGENTS.md)
 
 Explanation → Pause (Sec 2+ = non-exam variants) → log understanding + study time.
+
+## Bruce preferences (coach)
+
+- **Final paper cheat:** Include §2 **FT forward/inverse** + **property table** (see `reference/cheat-sheet.md`).
+- **Extra practice:** Numbers/wording **not** copied from HW6 or from the explanation just given (same skill, different constants).
 
 ---
 
