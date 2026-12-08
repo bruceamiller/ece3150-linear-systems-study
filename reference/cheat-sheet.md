@@ -30,19 +30,32 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 
 ## Section 2 — Midterm 2 / HW6–7
 
-**FT:** X(ω)=∫ x(t)e^{−iωt}dt. **Linearity:** split sums.
+**Definition (x↔X):**
+
+- **Forward:** X(ω) = ∫_{−∞}^{∞} x(t) e^{−iωt} dt  
+- **Inverse:** x(t) = (1/2π) ∫_{−∞}^{∞} X(ω) e^{iωt} dω  
+
+**Linearity:** F{a x₁ + b x₂} = a X₁ + b X₂.
 
 **Symmetry:** Real x: X(−ω)=X*(ω). Even x ⇒ real even X; odd x ⇒ imag odd X.
 
-**Delay:** x(t−t₀)↔e^{−iωt₀}X(ω). **Modulation:** x(t)e^{iω_c t}↔X(ω−ω_c). **Scale:** x(at)↔(1/|a|)X(ω/a). **Both:** x(at+b)↔(1/|a|)e^{iωb/a}X(ω/a).
+**Time → frequency (HW6 core):**
 
-**t·x(t):** i dX/dω. **Conv in time:** Y=XH. **Multiply in time:** Y=(1/2π)(X∗H).
+| In time | In frequency |
+|--------|----------------|
+| x(t−t₀) | e^{−iωt₀} X(ω) — phase; not X(ω−t₀) |
+| x(t) e^{iω_c t} | X(ω−ω_c) — slide spectrum |
+| x(at), a≠0 | (1/\|a\|) X(ω/a) |
+| x(at+b) | (1/\|a\|) e^{iωb/a} X(ω/a) |
+| t x(t) | i (dX/dω) |
+| x′(t) | iω X(ω) |
+| x″(t) | −ω² X(ω) |
 
-**Derivatives:** F{x′}=iωX; F{x″}=−ω²X.
+**Conv vs multiply:** y=x∗h → **Y=HX** (no 2π). y=x·h → **Y=(1/2π)(X∗H)**.
 
-**X(0):** ∫x dt. Tent e^{−a|t|}: area **2/a**.
+**DC / energy:** X(0)=∫x dt (not x(0)). ∫|x|² dt = (1/2π)∫|X|² dω.
 
-**Pairs:** δ↔1; e^{−a|t|}↔2a/(a²+ω²).
+**Pairs:** δ↔1; e^{−a\|t\|}↔2a/(a²+ω²). Tent e^{−a\|t\|}: area **2/a**.
 
 **ODE:** Transform → polynomial in iω → Y=G(ω)X. PF: 1/A−1/B=(B−A)/(AB).
 
