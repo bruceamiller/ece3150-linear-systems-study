@@ -11,7 +11,7 @@
 | # | Topic | Prompt (summary) | Your answer | Status | Notes |
 |---|--------|------------------|-------------|--------|--------|
 | H6.1 | Meaning of X(ω) | Frequency content? | Frequency content: match score / breakdown per ω | OK | e^{-iωt} weighting; X(0)=area |
-| H6.2 | Linearity | 4X₁−X₂ | | | |
+| H6.2 | Linearity | 4X₁−X₂ | 4X₁(ω)−X₂(ω) | OK | |
 | H6.3 | Delay | x(t−3) | | | |
 | H6.4 | Modulation | x(t)e^{i5t} | | | |
 | H6.5 | Scale | x(3t) | | | |
