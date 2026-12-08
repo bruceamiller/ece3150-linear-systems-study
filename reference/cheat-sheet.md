@@ -2,6 +2,8 @@
 
 During timed Midterm/HW practice, use **only** the section you are testing.
 
+**Final exam (Wed Dec 10 — both sides allowed):** Copy onto your **printed** cheat sheet at least **Section 2 “Definition (x↔X)”** (forward + inverse) and the **“Time → frequency”** table. Add §1 and §3 blocks you still reach for. This repo is the text source; desktop PDF may lag.
+
 ---
 
 ## Section 1 — Midterm 1 / HW2–3
