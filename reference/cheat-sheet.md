@@ -6,6 +6,8 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 
 ## Section 1 — Midterm 1 / HW2–3
 
+**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ) (rect FT → sin/ω).
+
 **Period:** cos(ωt) period 2π/ω. Sum: T₀ = LCM of individual periods.
 
 **Step / pulse:** u(t)=1 for t≥0. Pulse u(t−a)−u(t−b) is 1 on [a,b).
@@ -29,6 +31,8 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 ---
 
 ## Section 2 — Midterm 2 / HW6–7
+
+**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ) (rect/sinc integrals).
 
 **FT:** X(ω)=∫ x(t)e^{−iωt}dt. **Linearity:** split sums.
 
@@ -55,6 +59,8 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 ---
 
 ## Section 3 — HW8 / HW4–5
+
+**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ) (sin/cos ↔ exponentials).
 
 **FS:** ω₀=2π/T₀. Even ⇒ b_n=0; odd ⇒ a₀=0, a_n=0.
 
