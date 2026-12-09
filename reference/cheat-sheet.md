@@ -8,7 +8,7 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 
 ## Section 1 — Midterm 1 / HW2–3
 
-**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ) (rect FT → sin/ω).
+**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ). With **θ = aω:** e^{iaω} − e^{−iaω} = 2i sin(aω). **Flip** (FT bounds ±a): e^{−iaω} − e^{iaω} = −2i sin(aω).
 
 **Period:** cos(ωt) period 2π/ω. Sum: T₀ = LCM of individual periods.
 
@@ -81,8 +81,9 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 
 - **Causal:** \(x(t)=e^{-\alpha t}\,u(t)\), \(\alpha>0\):
   \(X(\omega)=\int_0^{\infty}e^{-\alpha t}e^{-i\omega t}\,dt=\int_0^{\infty}e^{-(\alpha+i\omega)t}\,dt=\dfrac{1}{\alpha+i\omega}\).
-- **Euler (rect → sin):** \(e^{i\theta}=\cos\theta+i\sin\theta\); \(\cos\theta=\tfrac12(e^{i\theta}+e^{-i\theta})\); \(\sin\theta=\tfrac{1}{2i}(e^{i\theta}-e^{-i\theta})\). So \(e^{-i3\omega}-e^{i3\omega}=-2i\sin(3\omega)\).
-- **Centered rect** height 1, \([-T,T]\): \(X(\omega)=\int_{-T}^{T}e^{-i\omega t}\,dt=\dfrac{2\sin(T\omega)}{\omega}\) (\(\omega\neq 0\)); \(X(0)=2T\).
+- **Euler (rect → sin):** \(e^{i\theta}-e^{-i\theta}=2i\sin\theta\). Set **\(\theta=a\omega\):** \(e^{ia\omega}-e^{-ia\omega}=2i\sin(a\omega)\).
+- **Flip after \(\int_{-a}^{a} e^{-i\omega t}\,dt\):** numerator is \(e^{-ia\omega}-e^{ia\omega}=-\bigl(e^{ia\omega}-e^{-ia\omega}\bigr)=-2i\sin(a\omega)\); divide by \(-i\omega\) → **\(2\sin(a\omega)/\omega\)**.
+- **Centered rect** height 1, \([-a,a]\): \(X(\omega)=2\sin(a\omega)/\omega\) (\(\omega\neq 0\)); \(X(0)=2a\) (**HW6 Q16:** \(a=2\)).
 - **Two-sided tent** \(e^{-a|t|}\): split at \(t=0\) → two integrals \(\int_{-\infty}^0 e^{at}e^{-i\omega t}dt+\int_0^{\infty}e^{-at}e^{-i\omega t}dt\) → **\(2a/(a^2+\omega^2)\)**.
 
 **ODE:** Transform → polynomial in iω → Y=G(ω)X. PF: 1/A−1/B=(B−A)/(AB).
@@ -97,7 +98,7 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 
 ## Section 3 — HW8 / HW4–5
 
-**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ) (sin/cos ↔ exponentials).
+**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ); e^{iaω} − e^{−iaω} = 2i sin(aω); flip: e^{−iaω} − e^{iaω} = −2i sin(aω).
 
 **FS:** ω₀=2π/T₀. Even ⇒ b_n=0; odd ⇒ a₀=0, a_n=0.
 
