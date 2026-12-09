@@ -65,7 +65,11 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 
 **Checks:** \(x(t/2)\) ⇒ \(a=1/2\) ⇒ \(2X(2\omega)\). \(x(3t)\) ⇒ \(\tfrac{1}{3}X(\omega/3)\). \((2t+1)x\) ⇒ \(2i\,dX/d\omega + X\).
 
-**Conv vs multiply:** y=x∗h → **Y=HX** (no 2π). y=x·h → **Y=(1/2π)(X∗H)**.
+**LTI time domain:** \(y(t)=(x*h)(t)=\int_{-\infty}^{\infty}x(\tau)\,h(t-\tau)\,d\tau\). **Impulse response:** \(h(t)=\) output when \(x(t)=\delta(t)\).
+
+**Pure tone check:** \(x(t)=e^{i\omega_0 t}\) ⇒ \(y(t)=H(\omega_0)\,e^{i\omega_0 t}\) (same \(\omega_0\); scale by \(H\) at that frequency).
+
+**Conv vs multiply:** \(y=x*h\) ⇒ **\(Y(\omega)=X(\omega)H(\omega)\)** (no 2π). \(y(t)=x(t)\,h(t)\) ⇒ **\(Y(\omega)=\frac{1}{2\pi}(X*H)(\omega)\)**.
 
 **DC / energy:** X(0)=∫x dt (not x(0)). ∫|x|² dt = (1/2π)∫|X|² dω.
 
