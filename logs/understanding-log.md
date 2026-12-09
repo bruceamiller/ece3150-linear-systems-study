@@ -18,7 +18,7 @@
 | H6.6 | Real even | class of X | Real and even in ω | OK | Special case of X(−ω)=X*(ω) |
 | H6.7 | t·x(t) | i dX/dω | (2t+1)x → 2i dX/dω + X | OK | Linearity + d/dω on X(ω) |
 | H6.8 | Conv vs multiply | y=x∗h | Y= XH | OK | Time product → conv in ω + 1/2π |
-| H6.9 | X(0) | ∫x vs x(0) | | | |
+| H6.9 | X(0) | ∫x vs x(0) | X(0)=∫x(t)dt | OK | e^{-iωt} at ω=0 is 1 |
 | H6.10 | Gaussian width | narrow t vs wide ω | | | |
 | H6.11 | Rect sinc | [−3,3] pulse | | | |
 | H6.12 | Inverse pair | 6/(9+ω²) | | | |
