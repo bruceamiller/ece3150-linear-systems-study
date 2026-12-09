@@ -79,6 +79,7 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 
 - **Causal:** \(x(t)=e^{-\alpha t}\,u(t)\), \(\alpha>0\):
   \(X(\omega)=\int_0^{\infty}e^{-\alpha t}e^{-i\omega t}\,dt=\int_0^{\infty}e^{-(\alpha+i\omega)t}\,dt=\dfrac{1}{\alpha+i\omega}\).
+- **Euler (rect → sin):** \(e^{i\theta}=\cos\theta+i\sin\theta\); \(\cos\theta=\tfrac12(e^{i\theta}+e^{-i\theta})\); \(\sin\theta=\tfrac{1}{2i}(e^{i\theta}-e^{-i\theta})\). So \(e^{-i3\omega}-e^{i3\omega}=-2i\sin(3\omega)\).
 - **Centered rect** height 1, \([-T,T]\): \(X(\omega)=\int_{-T}^{T}e^{-i\omega t}\,dt=\dfrac{2\sin(T\omega)}{\omega}\) (\(\omega\neq 0\)); \(X(0)=2T\).
 - **Two-sided tent** \(e^{-a|t|}\): split at \(t=0\) → two integrals \(\int_{-\infty}^0 e^{at}e^{-i\omega t}dt+\int_0^{\infty}e^{-at}e^{-i\omega t}dt\) → **\(2a/(a^2+\omega^2)\)**.
 
