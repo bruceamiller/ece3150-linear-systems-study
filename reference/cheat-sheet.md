@@ -75,6 +75,13 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 
 **Pairs:** δ↔1; e^{−a\|t\|}↔2a/(a²+ω²). Tent e^{−a\|t\|}: area **2/a**.
 
+**Integrate from definition (Part II):**
+
+- **Causal:** \(x(t)=e^{-\alpha t}\,u(t)\), \(\alpha>0\):
+  \(X(\omega)=\int_0^{\infty}e^{-\alpha t}e^{-i\omega t}\,dt=\int_0^{\infty}e^{-(\alpha+i\omega)t}\,dt=\dfrac{1}{\alpha+i\omega}\).
+- **Centered rect** height 1, \([-T,T]\): \(X(\omega)=\int_{-T}^{T}e^{-i\omega t}\,dt=\dfrac{2\sin(T\omega)}{\omega}\) (\(\omega\neq 0\)); \(X(0)=2T\).
+- **Two-sided tent** \(e^{-a|t|}\): split at \(t=0\) → two integrals \(\int_{-\infty}^0 e^{at}e^{-i\omega t}dt+\int_0^{\infty}e^{-at}e^{-i\omega t}dt\) → **\(2a/(a^2+\omega^2)\)**.
+
 **ODE:** Transform → polynomial in iω → Y=G(ω)X. PF: 1/A−1/B=(B−A)/(AB).
 
 **Circuits:** H=V_out/V_in — **name output**. Series Z: R, iωL, 1/(iωC). **H=Z_out/Z_tot**.
