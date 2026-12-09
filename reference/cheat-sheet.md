@@ -71,7 +71,14 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 
 **Pure tone check:** \(x(t)=e^{i\omega_0 t}\) ⇒ \(y(t)=H(\omega_0)\,e^{i\omega_0 t}\) (same \(\omega_0\); scale by \(H\) at that frequency).
 
-**Conv vs multiply:** \(y=x*h\) ⇒ **\(Y(\omega)=X(\omega)H(\omega)\)** (no 2π). \(y(t)=x(t)\,h(t)\) ⇒ **\(Y(\omega)=\frac{1}{2\pi}(X*H)(\omega)\)**.
+**Conv vs multiply (do not swap):**
+
+| Problem shape | \(Y(\omega)\) | HW6 |
+|---------------|----------------|-----|
+| \(y = x * h\) (convolve in **time**) | **\(X(\omega)H(\omega)\)** | **Q11 → C** |
+| \(y(t) = x(t)\,h(t)\) (multiply in **time**) | **\(\frac{1}{2\pi}(X*H)(\omega)\)** | **Q12 → B** |
+
+No 2π on Q11; no plain \(XH\) on Q12.
 
 **DC / energy:** X(0)=∫x dt (not x(0)). ∫|x|² dt = (1/2π)∫|X|² dω.
 
