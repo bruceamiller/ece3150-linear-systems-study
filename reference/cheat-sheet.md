@@ -2,6 +2,8 @@
 
 During timed Midterm/HW practice, use **only** the section you are testing.
 
+**Final exam (Wed Dec 10 — both sides allowed):** Copy onto your **printed** cheat sheet at least **Section 2 “Definition (x↔X)”** (forward + inverse) and the **“Time → frequency”** table. Add §1 and §3 blocks you still reach for. This repo is the text source; desktop PDF may lag.
+
 ---
 
 ## Section 1 — Midterm 1 / HW2–3
@@ -32,21 +34,56 @@ During timed Midterm/HW practice, use **only** the section you are testing.
 
 ## Section 2 — Midterm 2 / HW6–7
 
-**Euler:** e^{iθ} − e^{−iθ} = 2i sin(θ) (rect/sinc integrals).
+**Definition (x↔X):**
 
-**FT:** X(ω)=∫ x(t)e^{−iωt}dt. **Linearity:** split sums.
+- **Forward:** X(ω) = ∫_{−∞}^{∞} x(t) e^{−iωt} dt  
+- **Inverse:** x(t) = (1/2π) ∫_{−∞}^{∞} X(ω) e^{iωt} dω  
+
+**Linearity:** F{a x₁ + b x₂} = a X₁ + b X₂.
 
 **Symmetry:** Real x: X(−ω)=X*(ω). Even x ⇒ real even X; odd x ⇒ imag odd X.
 
-**Delay:** x(t−t₀)↔e^{−iωt₀}X(ω). **Modulation:** x(t)e^{iω_c t}↔X(ω−ω_c). **Scale:** x(at)↔(1/|a|)X(ω/a). **Both:** x(at+b)↔(1/|a|)e^{iωb/a}X(ω/a).
+**Time → frequency (HW6 core):**
 
-**t·x(t):** i dX/dω. **Conv in time:** Y=XH. **Multiply in time:** Y=(1/2π)(X∗H).
+| In time | In frequency |
+|--------|----------------|
+| x(t−t₀) | e^{−iωt₀} X(ω) — phase; not X(ω−t₀) |
+| x(t) e^{iω_c t} | X(ω−ω_c) — slide spectrum |
+| x(at), a≠0 | (1/\|a\|) X(ω/a) |
+| x(at+b) | (1/\|a\|) e^{iωb/a} X(ω/a) |
+| t x(t) | i (dX/dω) |
+| x′(t) | iω X(ω) |
+| x″(t) | −ω² X(ω) |
 
-**Derivatives:** F{x′}=iωX; F{x″}=−ω²X.
+**u-sub on the integral (derive any row above):**
 
-**X(0):** ∫x dt. Tent e^{−a|t|}: area **2/a**.
+Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrightarrow X\).
 
-**Pairs:** δ↔1; e^{−a|t|}↔2a/(a²+ω²).
+1. **Delay** \(y(t)=x(t-t_0)\): let \(u=t-t_0\) → \(Y(\omega)=e^{-i\omega t_0}X(\omega)\).
+2. **Modulation** \(y(t)=x(t)e^{i\omega_c t}\): combine exponents → \(Y(\omega)=X(\omega-\omega_c)\).
+3. **Scale** \(y(t)=x(at)\), \(a\neq 0\): let \(u=at\), \(t=u/a\), \(dt=du/a\) → \(Y(\omega)=\dfrac{1}{|a|}\,X\!\left(\dfrac{\omega}{a}\right)\).
+4. **Scale + shift** \(y(t)=x(at+b)\): let \(u=at+b\) → \(Y(\omega)=\dfrac{1}{|a|}\,e^{i\omega b/a}\,X\!\left(\dfrac{\omega}{a}\right)\).
+5. **\(t\,x(t)\)** (differentiate \(X\)): \(X(\omega)=\int x(t)e^{-i\omega t}\,dt\) ⇒ \(\dfrac{dX}{d\omega}=\int x(t)(-it)e^{-i\omega t}\,dt\) ⇒ \(\mathcal{F}\{t\,x\}=i\,\dfrac{dX}{d\omega}\).
+
+**Checks:** \(x(t/2)\) ⇒ \(a=1/2\) ⇒ \(2X(2\omega)\). \(x(3t)\) ⇒ \(\tfrac{1}{3}X(\omega/3)\). \((2t+1)x\) ⇒ \(2i\,dX/d\omega + X\).
+
+**LTI time domain:** \(y(t)=(x*h)(t)=\int_{-\infty}^{\infty}x(\tau)\,h(t-\tau)\,d\tau\). **Impulse response:** \(h(t)=\) output when \(x(t)=\delta(t)\).
+
+**Pure tone check:** \(x(t)=e^{i\omega_0 t}\) ⇒ \(y(t)=H(\omega_0)\,e^{i\omega_0 t}\) (same \(\omega_0\); scale by \(H\) at that frequency).
+
+**Conv vs multiply:** \(y=x*h\) ⇒ **\(Y(\omega)=X(\omega)H(\omega)\)** (no 2π). \(y(t)=x(t)\,h(t)\) ⇒ **\(Y(\omega)=\frac{1}{2\pi}(X*H)(\omega)\)**.
+
+**DC / energy:** X(0)=∫x dt (not x(0)). ∫|x|² dt = (1/2π)∫|X|² dω.
+
+**Pairs:** δ↔1; e^{−a\|t\|}↔2a/(a²+ω²). Tent e^{−a\|t\|}: area **2/a**.
+
+**Integrate from definition (Part II):**
+
+- **Causal:** \(x(t)=e^{-\alpha t}\,u(t)\), \(\alpha>0\):
+  \(X(\omega)=\int_0^{\infty}e^{-\alpha t}e^{-i\omega t}\,dt=\int_0^{\infty}e^{-(\alpha+i\omega)t}\,dt=\dfrac{1}{\alpha+i\omega}\).
+- **Euler (rect → sin):** \(e^{i\theta}=\cos\theta+i\sin\theta\); \(\cos\theta=\tfrac12(e^{i\theta}+e^{-i\theta})\); \(\sin\theta=\tfrac{1}{2i}(e^{i\theta}-e^{-i\theta})\). So \(e^{-i3\omega}-e^{i3\omega}=-2i\sin(3\omega)\).
+- **Centered rect** height 1, \([-T,T]\): \(X(\omega)=\int_{-T}^{T}e^{-i\omega t}\,dt=\dfrac{2\sin(T\omega)}{\omega}\) (\(\omega\neq 0\)); \(X(0)=2T\).
+- **Two-sided tent** \(e^{-a|t|}\): split at \(t=0\) → two integrals \(\int_{-\infty}^0 e^{at}e^{-i\omega t}dt+\int_0^{\infty}e^{-at}e^{-i\omega t}dt\) → **\(2a/(a^2+\omega^2)\)**.
 
 **ODE:** Transform → polynomial in iω → Y=G(ω)X. PF: 1/A−1/B=(B−A)/(AB).
 
