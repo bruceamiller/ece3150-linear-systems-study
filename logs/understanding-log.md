@@ -20,7 +20,7 @@
 | H6.8 | Conv vs multiply | y=x∗h | Y= XH | OK | Time product → conv in ω + 1/2π |
 | H6.9 | X(0) | ∫x vs x(0) | X(0)=∫x(t)dt | OK | e^{-iωt} at ω=0 is 1 |
 | H6.10 | Gaussian width | narrow t vs wide ω | e^{-9t^2} narrower; its X wider in ω | OK | Narrower t ↔ wider spectrum |
-| H6.11 | Rect sinc | [−3,3] pulse | | | |
+| H6.11 | Rect sinc | [−3,3] pulse | 2 sin(3ω)/ω (sin(3ω) inside) | OK | Not sin(ω) with 6 only |
 | H6.12 | Inverse pair | 6/(9+ω²) | | | |
 
 ### HW6 timed (after pauses)
