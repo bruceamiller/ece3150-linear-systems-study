@@ -61,8 +61,9 @@ Start from \(\mathcal{F}\{y\}=\int y(t)\,e^{-i\omega t}\,dt\). Know \(x\leftrigh
 2. **Modulation** \(y(t)=x(t)e^{i\omega_c t}\): combine exponents → \(Y(\omega)=X(\omega-\omega_c)\).
 3. **Scale** \(y(t)=x(at)\), \(a\neq 0\): let \(u=at\), \(t=u/a\), \(dt=du/a\) → \(Y(\omega)=\dfrac{1}{|a|}\,X\!\left(\dfrac{\omega}{a}\right)\).
 4. **Scale + shift** \(y(t)=x(at+b)\): let \(u=at+b\) → \(Y(\omega)=\dfrac{1}{|a|}\,e^{i\omega b/a}\,X\!\left(\dfrac{\omega}{a}\right)\).
+5. **\(t\,x(t)\)** (differentiate \(X\)): \(X(\omega)=\int x(t)e^{-i\omega t}\,dt\) ⇒ \(\dfrac{dX}{d\omega}=\int x(t)(-it)e^{-i\omega t}\,dt\) ⇒ \(\mathcal{F}\{t\,x\}=i\,\dfrac{dX}{d\omega}\).
 
-**Checks:** \(x(t/2)\) ⇒ \(a=1/2\) ⇒ \(2X(2\omega)\). \(x(3t)\) ⇒ \(\tfrac{1}{3}X(\omega/3)\).
+**Checks:** \(x(t/2)\) ⇒ \(a=1/2\) ⇒ \(2X(2\omega)\). \(x(3t)\) ⇒ \(\tfrac{1}{3}X(\omega/3)\). \((2t+1)x\) ⇒ \(2i\,dX/d\omega + X\).
 
 **Conv vs multiply:** y=x∗h → **Y=HX** (no 2π). y=x·h → **Y=(1/2π)(X∗H)**.
 
