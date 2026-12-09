@@ -16,7 +16,7 @@
 | H6.4 | Modulation | x(t)e^{i5t} | X(ω−5) | OK | Multiply time → arg shift in X |
 | H6.5 | Scale | x(3t) | (1/3) X(ω/3) | OK | 1/\|a\| and ω/a from u-sub |
 | H6.6 | Real even | class of X | Real and even in ω | OK | Special case of X(−ω)=X*(ω) |
-| H6.7 | t·x(t) | i dX/dω | | | |
+| H6.7 | t·x(t) | i dX/dω | (2t+1)x → 2i dX/dω + X | OK | Linearity + d/dω on X(ω) |
 | H6.8 | Conv vs multiply | y=x∗h | | | |
 | H6.9 | X(0) | ∫x vs x(0) | | | |
 | H6.10 | Gaussian width | narrow t vs wide ω | | | |
