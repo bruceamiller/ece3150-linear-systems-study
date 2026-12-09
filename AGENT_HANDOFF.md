@@ -31,7 +31,7 @@ After H6 pauses (and quick HW6 Check): timed **HW6** on paper/PDF (laptop); scor
 
 - **Section 1:** complete  
 - **Section 2 study + MT2:** complete; weak spots: symmetry **letter** (real even = B not A), **X(0)** area not x(0), **x(at+b)** delay vs exponent, **partial fractions** B−A on top  
-- **HW6 study pauses:** **H6.1–H6.4** OK; next **H6.5** scale  
+- **HW6 study pauses:** **H6.1–H6.12** OK in log; next **HW6 Check** then timed HW6  
 - **Section 3:** not started  
 
 Known MT2 fixes: δ scaling (Sec 1); **t·x** TI vs linear; circuit **output node**.
